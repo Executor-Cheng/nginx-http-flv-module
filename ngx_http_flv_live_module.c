@@ -2275,7 +2275,7 @@ ngx_http_flv_live_append_shared_bufs(ngx_rtmp_core_srv_conf_t *cscf,
                        *iter, *last_in, **tail, prev_tag_size;
     u_char             *pos,
 #if !(NGX_WIN32)
-                        chunk_item[ngx_strlen("0000000000000000" CRLF) + 1];
+                        chunk_item[sizeof("0000000000000000" CRLF)];
 #else
                         chunk_item[19];
 #endif
