@@ -8,7 +8,7 @@
 
 如果您喜欢这个模块，可以通过赞赏来支持我的工作，非常感谢！
 
-![reward_qrcode_winshining](https://gitee.com/winshining/nginx-http-flv-module/raw/master/qrcode/reward_qrcode_winshining.png)
+![reward_qrcode_winshining](https://raw.githubusercontent.com/wiki/winshining/nginx-http-flv-module/reward_qrcode_winshining.png)
 
 ### 感谢
 
@@ -26,7 +26,7 @@
 
 |           功能           | nginx-http-flv-module | nginx-rtmp-module |                  备注                    |
 | :----------------------: | :-------------------: | :---------------: | :--------------------------------------: |
-|     HTTP-FLV (播放)      |           √           |         x         |     支持 HTTPS-FLV 和 chunked 回复       |
+| HTTP-FLV (HTTP/1.x 播放) |           √           |         x         |      支持 HTTPS-FLV 和 chunked 回复      |
 |         GOP 缓存         |           √           |         x         |                                          |
 |         虚拟主机         |           √           |         x         |                                          |
 |   省略 `listen` 配置项   |           √           |       见备注      |        配置中必须有一个 `listen`         |
@@ -37,6 +37,7 @@
 |   JSON 风格的数据信息    |           √           |         x         |                                          |
 |      录制的数据信息      |           √           |         x         |                                          |
 |        大小端无关        |           √           |       见备注      |        `big-endian` 分支部分支持         |
+|       播放连接超时       |           √           |         x         |                                          |
 
 ## 兼容性
 
